@@ -6,6 +6,27 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
+:root {
+  --siem-bg: #0b060a;
+  --siem-surface: #150b13;
+  --siem-critical: #f43f5e;
+  --siem-high: #fb923c;
+  --siem-muted: #94a3b8;
+}
+
 body {
   font-family: var(--font-sans);
+  background-color: var(--siem-bg);
+  background-image:
+    radial-gradient(circle at 15% 0%, rgba(244, 63, 94, 0.09), transparent 45%),
+    radial-gradient(circle at 85% 15%, rgba(251, 146, 60, 0.06), transparent 35%);
+}
+
+.siem-log-box::-webkit-scrollbar {
+  width: 6px;
+}
+
+.siem-log-box::-webkit-scrollbar-thumb {
+  background: rgba(244, 63, 94, 0.35);
+  border-radius: 9999px;
 }

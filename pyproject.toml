@@ -1,0 +1,9 @@
+[project]
+name = "sentinel-siem-ids"
+version = "1.1.0"
+description = "Python log-based intrusion detection SIEM correlator & TypeScript SOC console"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+sentinel-ids = "engine.sentinel_siem:main"
